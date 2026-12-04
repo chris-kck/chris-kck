@@ -45,19 +45,19 @@
 
 <p align="center">
   <a href="https://github.com/chris-kck">
-    <img width="49%" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=chris-kck&theme=tokyonight" alt="Profile details"/>
+    <img width="49%" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=chris-kck&theme=tokyonight&animation=sequence" alt="Profile details"/>
   </a>
   <a href="https://github.com/chris-kck">
-    <img width="49%" src="https://streak-stats.demolab.com/?user=chris-kck&theme=tokyonight&hide_border=true" alt="GitHub streak"/>
+    <img width="49%" src="https://streak-stats.demolab.com/?user=chris-kck&theme=tokyonight&hide_border=true&animation=sequence" alt="GitHub streak"/>
   </a>
 </p>
 
 <p align="center">
   <a href="https://github.com/chris-kck">
-    <img width="49%" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=chris-kck&theme=tokyonight&exclude=github-slideshow,openclassroom,EXERCICE_JAVA" alt="Repos per language"/>
+    <img width="49%" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=chris-kck&theme=tokyonight&exclude=github-slideshow,openclassroom,EXERCICE_JAVA&animation=sequence" alt="Repos per language"/>
   </a>
   <a href="https://github.com/chris-kck">
-    <img width="49%" src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=chris-kck&theme=tokyonight" alt="Most commit language"/>
+    <img width="49%" src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=chris-kck&theme=tokyonight&animation=sequence" alt="Most commit language"/>
   </a>
 </p>
 <!-- </details> -->
