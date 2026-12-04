@@ -33,7 +33,7 @@
   </tr>
 </table>
 
-<div align="left">
+<div align="center">
 <h2>I have decent knowledge of</h2>
 
 <img src="https://skillicons.dev/icons?i=kubernetes,dynamodb,grafana,prometheus,pytorch&perline=7">
