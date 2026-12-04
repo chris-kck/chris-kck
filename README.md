@@ -42,10 +42,6 @@
 <!-- <details> -->
 <h2 align="center">⚡️ More about my coding life</h2>
 <br />
-<p align="center" style="display:inline">
-  <img src ="https://github-readme-stats.vercel.app/api?username=chris-kck&show_icons=true&count_private=true&theme=gruvbox_light&hide=issues,contribs&include_all_commits=true&bg_color=00000000">
-  <img src ="https://github-readme-stats.vercel.app/api/top-langs/?username=chris-kck&layout=compact&hide=objective-c,html&theme=gruvbox_light&bg_color=00000000&langs_count=10" width=40%>
-</p>
 
 <p align="center">
   <a href="https://github.com/chris-kck">
