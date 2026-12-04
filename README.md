@@ -46,4 +46,22 @@
   <img src ="https://github-readme-stats.vercel.app/api?username=chris-kck&show_icons=true&count_private=true&theme=gruvbox_light&hide=issues,contribs&include_all_commits=true&bg_color=00000000">
   <img src ="https://github-readme-stats.vercel.app/api/top-langs/?username=chris-kck&layout=compact&hide=objective-c,html&theme=gruvbox_light&bg_color=00000000&langs_count=10" width=40%>
 </p>
+
+<p align="center">
+  <a href="https://github.com/chris-kck">
+    <img width="49%" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=chris-kck&theme=tokyonight" alt="Profile details"/>
+  </a>
+  <a href="https://github.com/chris-kck">
+    <img width="49%" src="https://streak-stats.demolab.com/?user=chris-kck&theme=tokyonight&hide_border=true" alt="GitHub streak"/>
+  </a>
+</p>
+
+<p align="center">
+  <a href="https://github.com/chris-kck">
+    <img width="49%" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=chris-kck&theme=tokyonight&exclude=github-slideshow,openclassroom,EXERCICE_JAVA" alt="Repos per language"/>
+  </a>
+  <a href="https://github.com/chris-kck">
+    <img width="49%" src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=chris-kck&theme=tokyonight" alt="Most commit language"/>
+  </a>
+</p>
 <!-- </details> -->
