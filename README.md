@@ -13,26 +13,28 @@
 ❯ 👯 I’m looking to collaborate on TS/PY Open Source projects.<br>
 ❯ 🤔 I’m looking for help with advancing my DevOps knowledge.
 
+
 <div align="center"> 
-  Visitors count<br>
+  Spectator Count<br>
   <img src="https://visitor-badge.laobi.icu/badge?page_id=chris.kck.visitors&left_color=red&right_color=green&left_text=Visitor%20Number%3A" />
   </div>
 
 
-
+<table>
+  <tr>
+    <td align="left" valign="top" width="50%">
+      <h2>Currently working with</h2>
+      <img src="https://skillicons.dev/icons?i=react,js,ts,py,jest,regex,tailwind,nextjs,postgres,postman,linux,bash,git,nginx,idea,ai,vercel,aws,github&perline=7">
+    </td>
+    <td align="left" valign="top" width="50%">
+      <h2>Previously worked with</h2>
+      <img src="https://skillicons.dev/icons?i=c,cpp,docker,matlab,cmake,django,express,figma,linux,mongo,mysql,nodejs,sqlite,sentry,sequelize,raspberrypi,wordpress,jquery,pnpm&perline=7">
+    </td>
+  </tr>
+</table>
 
 <div align="left">
-<h2>Currently working with</h2>
-  <img src="https://skillicons.dev/icons?i=react,js,ts,py,jest,regex,tailwind,nextjs,postgres,postman,linux,bash,git,nginx,idea,ai,vercel,aws,github&perline=7">
-</div>
-
-<div align="left">
-<h2>Previously worked with</h2>
-<img src="https://skillicons.dev/icons?i=c,cpp,docker,matlab,cmake,django,express,figma,linux,mongo,mysql,nodejs,sqlite,sentry,sequelize,raspberrypi,wordpress,jquery,pnpm&perline=7">
-</div>
-
-<div align="left">
-<h2>Have basic knowledge of</h2>
+<h2>I have decent knowledge of</h2>
 
 <img src="https://skillicons.dev/icons?i=kubernetes,dynamodb,grafana,prometheus,pytorch&perline=7">
 
